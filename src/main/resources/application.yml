@@ -1,0 +1,25 @@
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/demo
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8080
+
+nh:
+  api:
+    base-url: ${NH_API_BASE_URL:http://localhost:9000}
+    client-key: ${NH_API_CLIENT_KEY:demo-key}
+    client-secret: ${NH_API_CLIENT_SECRET:demo-secret}
