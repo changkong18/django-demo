@@ -15,6 +15,7 @@ class NHApi(object):
 
     # FIXME
     # 获取调用NH系统API需要的token
+    # 从API提供方的文档获悉，每次获取到的token，其有效期是20分钟。
     def get_token(self):
         response = requests.post(
             self.api_url + '/api/identity/connect/token',
