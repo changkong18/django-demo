@@ -17,7 +17,7 @@ public class NhTasks {
     }
 
     // FIXME
-    // Celery异步任务，刷新调用NH系统API需要的token
+    // 异步任务，刷新调用NH系统API需要的token
     public void refreshNhToken() {
         nhApiClient.getToken();
     }

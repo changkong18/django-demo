@@ -142,7 +142,7 @@ public class NhApiClient {
         }
     }
 
-    // 根据Name和DOB查询NH上的病人
+    // 根据Name和DateOfBirthday查询NH上的病人
     /*
     查询结果为空[]，或者
     [
